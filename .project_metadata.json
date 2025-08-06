@@ -1,0 +1,16 @@
+{
+  "files": [
+    "app.py",
+    "templates/index.html",
+    "templates/about.html",
+    "requirements.txt",
+    ".env.example",
+    "README.md"
+  ],
+  "entry_point": "app.py",
+  "dependencies": [
+    "requirements.txt"
+  ],
+  "created_at": "2025-08-06T05:24:13.909591",
+  "updated_at": "2025-08-06T05:24:13.909599"
+}
